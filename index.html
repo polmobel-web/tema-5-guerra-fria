@@ -1,0 +1,158 @@
+
+<style>
+  .exam { font-family: var(--font-serif); color: var(--color-text-primary); max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
+  .exam-header { text-align: center; border-bottom: 2px solid var(--color-text-primary); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+  .exam-header h2 { font-size: 15px; font-weight: 500; margin-bottom: 4px; }
+  .exam-header p { font-size: 13px; color: var(--color-text-secondary); }
+  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; }
+  .field { border-bottom: 1px solid var(--color-text-primary); padding-bottom: 2px; font-size: 13px; color: var(--color-text-secondary); }
+  .pregunta { margin-bottom: 2rem; }
+  .p-titulo { font-size: 14px; font-weight: 500; margin-bottom: 0.75rem; line-height: 1.5; }
+  .p-titulo .pts { font-weight: 400; color: var(--color-text-secondary); }
+  .p-instruccion { font-size: 13px; font-style: italic; color: var(--color-text-secondary); margin-bottom: 0.75rem; }
+  .def-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 6px 16px; }
+  .def-item { font-size: 13px; padding: 4px 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .def-num { color: var(--color-text-tertiary); margin-right: 6px; }
+  .rel-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .rel-list { font-size: 13px; }
+  .rel-list li { padding: 5px 0; border-bottom: 0.5px solid var(--color-border-tertiary); list-style: none; display: flex; gap: 8px; }
+  .rel-list .ri { color: var(--color-text-tertiary); min-width: 18px; }
+  .rel-list .rd { color: var(--color-text-tertiary); }
+  .opciones-dev { font-size: 13px; }
+  .opciones-dev li { padding: 4px 0; list-style: none; display: flex; gap: 8px; }
+  .op-letra { font-weight: 500; color: var(--color-text-secondary); }
+  .texto-fuente { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-secondary); padding: 1rem; font-size: 13px; line-height: 1.7; margin-bottom: 0.75rem; }
+  .texto-fuente .fuente { text-align: right; font-style: italic; color: var(--color-text-secondary); font-size: 12px; margin-top: 0.5rem; }
+  .comentario-items { font-size: 13px; }
+  .comentario-items li { padding: 3px 0; list-style: none; display: flex; gap: 8px; }
+  .ci-letra { color: var(--color-text-secondary); }
+  .lineas { margin-top: 0.75rem; }
+  .linea { border-bottom: 0.5px solid var(--color-border-tertiary); height: 24px; margin-bottom: 2px; }
+  .separador { border: none; border-top: 1px solid var(--color-border-secondary); margin: 2rem 0; }
+  .nota { font-size: 12px; color: var(--color-text-tertiary); font-style: italic; text-align: center; margin-top: 1.5rem; }
+</style>
+
+<div class="exam">
+  <div class="exam-header">
+    <h2>La Guerra Fría — Un periodo que estremeció al mundo</h2>
+    <p>Historia del Mundo Contemporáneo · 1º Bachillerato</p>
+  </div>
+
+  <div class="field-row">
+    <div class="field">Nombre: ___________________________</div>
+    <div class="field">Curso: _______ &nbsp;&nbsp; Fecha: ___________</div>
+  </div>
+
+  <!-- PREGUNTA 1 -->
+  <div class="pregunta">
+    <p class="p-titulo">1. <span class="pts">(2 p)</span> <strong>Define</strong> <em>(elige hasta ocho)</em>:</p>
+    <div class="def-grid">
+      <div class="def-item"><span class="def-num">1)</span> Doctrina Truman</div>
+      <div class="def-item"><span class="def-num">2)</span> Plan Marshall</div>
+      <div class="def-item"><span class="def-num">3)</span> Telón de Acero</div>
+      <div class="def-item"><span class="def-num">4)</span> OTAN</div>
+      <div class="def-item"><span class="def-num">5)</span> Pacto de Varsovia</div>
+      <div class="def-item"><span class="def-num">6)</span> Bloqueo de Berlín</div>
+      <div class="def-item"><span class="def-num">7)</span> Coexistencia Pacífica</div>
+      <div class="def-item"><span class="def-num">8)</span> Sputnik</div>
+      <div class="def-item"><span class="def-num">9)</span> Détente</div>
+      <div class="def-item"><span class="def-num">10)</span> Perestroika</div>
+      <div class="def-item"><span class="def-num">11)</span> Glasnost</div>
+      <div class="def-item"><span class="def-num">12)</span> Comecon</div>
+      <div class="def-item"><span class="def-num">13)</span> Brigadas Internacionales</div>
+      <div class="def-item"><span class="def-num">14)</span> Muro de Berlín</div>
+      <div class="def-item"><span class="def-num">15)</span> Primavera de Praga</div>
+      <div class="def-item"><span class="def-num">16)</span> Doctrina Brezhnev</div>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <!-- PREGUNTA 2 -->
+  <div class="pregunta">
+    <p class="p-titulo">2. <span class="pts">(1,5 p)</span> <strong>Relaciona</strong> cada evento con su fecha correcta:</p>
+    <div class="rel-cols">
+      <ul class="rel-list">
+        <li><span class="ri">1)</span> Discurso del Telón de Acero</li>
+        <li><span class="ri">2)</span> Doctrina Truman y Plan Marshall</li>
+        <li><span class="ri">3)</span> Bloqueo de Berlín</li>
+        <li><span class="ri">4)</span> Guerra de Corea</li>
+        <li><span class="ri">5)</span> Lanzamiento del Sputnik</li>
+        <li><span class="ri">6)</span> Revolución cubana</li>
+        <li><span class="ri">7)</span> Construcción del Muro de Berlín</li>
+        <li><span class="ri">8)</span> Crisis de los misiles en Cuba</li>
+        <li><span class="ri">9)</span> Primavera de Praga</li>
+        <li><span class="ri">10)</span> Caída del Muro de Berlín</li>
+      </ul>
+      <ul class="rel-list">
+        <li><span class="rd">( &nbsp; )</span> 1946</li>
+        <li><span class="rd">( &nbsp; )</span> 1947</li>
+        <li><span class="rd">( &nbsp; )</span> 1948–1949</li>
+        <li><span class="rd">( &nbsp; )</span> 1950–1953</li>
+        <li><span class="rd">( &nbsp; )</span> 1957</li>
+        <li><span class="rd">( &nbsp; )</span> 1959</li>
+        <li><span class="rd">( &nbsp; )</span> 1961</li>
+        <li><span class="rd">( &nbsp; )</span> 1962</li>
+        <li><span class="rd">( &nbsp; )</span> 1968</li>
+        <li><span class="rd">( &nbsp; )</span> 1989</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <!-- PREGUNTA 3 -->
+  <div class="pregunta">
+    <p class="p-titulo">3. <span class="pts">(1,5 p)</span> <strong>Desarrolla uno</strong> de los siguientes epígrafes:</p>
+    <ul class="opciones-dev">
+      <li><span class="op-letra">A.</span> <strong>El origen de la Guerra Fría y la división del mundo en bloques.</strong></li>
+      <li><span class="op-letra">B.</span> <strong>La carrera armamentística y espacial entre EE.UU. y la URSS.</strong></li>
+      <li><span class="op-letra">C.</span> <strong>Las reformas de Gorbachov y el fin de la URSS.</strong> <em>(+0,5 p)</em></li>
+    </ul>
+    <div class="lineas">
+      <div class="linea"></div><div class="linea"></div><div class="linea"></div>
+      <div class="linea"></div><div class="linea"></div><div class="linea"></div>
+      <div class="linea"></div><div class="linea"></div>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <!-- PREGUNTA 4 -->
+  <div class="pregunta">
+    <p class="p-titulo">4. <span class="pts">(3 p)</span> <strong>Desarrolla</strong> el siguiente tema con los epígrafes indicados:</p>
+    <p class="p-instruccion">«La Guerra Fría: conflictos y crisis»</p>
+    <ul class="opciones-dev">
+      <li><span class="op-letra">a)</span> El Bloqueo de Berlín y la división de Alemania.</li>
+      <li><span class="op-letra">b)</span> La Guerra de Corea (1950–1953).</li>
+      <li><span class="op-letra">c)</span> La Crisis de los misiles en Cuba (1962).</li>
+    </ul>
+    <div class="lineas">
+      <div class="linea"></div><div class="linea"></div><div class="linea"></div>
+      <div class="linea"></div><div class="linea"></div><div class="linea"></div>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <!-- PREGUNTA 5 -->
+  <div class="pregunta">
+    <p class="p-titulo">5. <span class="pts">(2 p)</span> <strong>Comenta</strong> el siguiente texto siguiendo las pautas:</p>
+    <ul class="comentario-items">
+      <li><span class="ci-letra">a)</span> Clasificación.</li>
+      <li><span class="ci-letra">b)</span> Análisis.</li>
+      <li><span class="ci-letra">c)</span> Comentario.</li>
+    </ul>
+    <div class="texto-fuente">
+      «Creo que la política de los Estados Unidos debe consistir en apoyar a los pueblos libres que resisten los intentos de subyugación por parte de minorías armadas o por presiones exteriores. Creo que debemos ayudar a los pueblos libres a forjar su propio destino a su propia manera.»
+      <div class="fuente">Harry S. Truman, Discurso ante el Congreso, 12 de marzo de 1947</div>
+    </div>
+    <div class="lineas">
+      <div class="linea"></div><div class="linea"></div><div class="linea"></div>
+      <div class="linea"></div><div class="linea"></div><div class="linea"></div>
+      <div class="linea"></div><div class="linea"></div>
+    </div>
+  </div>
+
+  <p class="nota">DAR LA VUELTA A LA HOJA</p>
+</div>
